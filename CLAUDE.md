@@ -19,6 +19,8 @@ names. The root `README.md` only lists scripts and install steps.
 No bundler, no build step. Use pnpm.
 
 - `pnpm test`: behavior tests that load each script into jsdom against a simulated board.
+  The script runs `node --test --test-concurrency=2` so parallel sessions stay light on memory; to run one
+  file, `node --test <script>/test/<file>.test.mjs`.
 - `pnpm format:check` (Prettier; `pnpm format` writes). CI: `.github/workflows/format.yml`.
 - `pnpm lint`: oxlint (default rules, warnings fail). CI job `lint` in `.github/workflows/test.yml`.
 - CI `secret-scan` (gitleaks over the commits in the change) also runs in `test.yml`.

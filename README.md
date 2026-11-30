@@ -45,6 +45,8 @@ pnpm install
 pnpm test
 ```
 
+`pnpm test` runs at most two test files at once (`--test-concurrency=2`); to run one file, use `node --test <script>/test/<file>.test.mjs`.
+
 Each script's changes are listed in the `CHANGELOG.md` in its folder (changes that apply to every script are in the [root changelog](CHANGELOG.md)). Bugs and ideas go in the [issues](https://github.com/dividedby/games-scripts/issues).
 
 ## License
